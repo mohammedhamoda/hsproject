@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مشروع  تاريخ علوم</title>
+    <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/js/fontawesome.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet"></head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+<body>
+      <script src="script.js"></script>
+      
+    <nav>
+      <!-- <h1 class="brand">Brand</h1> -->
+      <ul class="_nav">
+
+      <a href="aboutus.html"><img id="icon" src="icon.png"></a>
+
+      </ul>
+        
+    </nav>
+
+<center>
+        
+  <div class="row">
+    <div class="cont">
+      <h1>علم الفلك</h1>
+      <p>دوس واعرف ابرز حاجات عملوها في علم الفلك</p>
+      <img src="falak.png" alt="story">
+      <center>
+      <button onclick="showPopup('المصريين القدماء وضعوا تقويم شمسي دقيق مكون من 365 يوم ، استخدموا المسلات الطويلة لتحديد الوقت والزمن عن طريق قياس طول ظلها واستخدموا الساعات المائية لقياس الزمن اللي كان فيها تقسيمات زمنية ثابتة ، حددوا الاتجاهات من خلال النجوم ، ربطوا بين الفلك والعقيدة مثل ما عبدوا الاله رع اللي كان بيمثل الشمس', null, null)">اعرف اكتر</button>
+      </center>
+    </div>
+
+    <div class="cont">
+      <h1>علم الحساب والهندسة</h1>
+      <p>دوس واعرف ابرز حاجات عملوها في علم الحساب والهندسة</p>
+      <img src="hndsa.png" alt="هندسة">
+      <center>
+        <button onclick="showPopup('المصريين القدماء قدروا يوصلوا لمعادلة قريبة تحسب مساحة الدائرة ، توصلوا لمعادلات قدروا يحسبوا بيها حجم الهرم الناقص والهرم المنتظم ، عرفوا بعض مبادئ حساب المثلثات وطبقوها في بناء الاهرامات ، استخدموا ادوات بسيطة زي الحبال المدرجة ، والمناقل ، والموازين المائية لتحقيق استواء الاسطح ودقة الزوايا ، استخدموا علم الحساب في تحديد مساحة الاراضي والتجارة وتحديد الضرائب والاحصاء لسجيل عدد الجنود والغنائم والقرابين', null, null)">اعرف اكتر</button>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="cont">
+      <h1>علم الطب</h1>
+      <p>دوس واعرف ابرز حاجات عملوها في علم الحساب والهندسة</p>
+      <img src="med.png" alt="story">
+      <center>
+        <button onclick="showPopup('المصريين القدماء برعوا في الطب، فمارسوا الجراحة وعلاج الجروح وتجبير العظام كما ورد في بردية إدوين سميث، واستخدموا أكثر من 200 نوع من النباتات الطبية إلى جانب المعادن مثل زيت الخروع والكزبرة والنعناع. التحنيط ساعدهم على فهم واسع لتشريح جسم الإنسان، وشجع الأطباء على النظافة الشخصية والوقاية من العدوى. اشتهروا بتحضير الأدوية من الأعشاب وخلطها أحيانًا بالعسل أو النبيذ، وظهر لديهم تخصصات طبية مثل طب العيون وطب الأسنان. وفي جانب المعتقدات كانوا يرون أن الآلهة والسحر قد يكون لهم دور في المرض والشفاء، فجمعوا بين العلاج العملي والتعاويذ والصلوات. من أبرز الشخصيات الطبية: إمحوتب الذي اعتبر لاحقًا إلهًا للطب، وإيزيس التي نُسب إليها الشفاء والمعرفة الطبية.', null, null)">اعرف اكتر</button>
+      </center>
+    </div>
+  </div>
+</center>
+<div id="popup" class="popup">
+    <div class="close" onclick="closePopup()"><i class="fa fa-times" aria-hidden="true"></i></div>
+    <p id="popupText"></p>
+    <img id="popupImage" style="display:none;" />
+    <video id="popupVideo" style="display:none;" controls width="300">
+        <source src="" type="video/mp4">
+        المتصفح بتاعك مش بيدعم تشغيل الفيديو.
+    </video>
+</div>
+
+
+</body>
+</html>
